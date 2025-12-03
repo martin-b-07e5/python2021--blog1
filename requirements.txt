@@ -1,5 +1,5 @@
 asgiref==3.9.1
-Django==5.2.4
+Django==5.2.9
 mysqlclient==2.2.7
 python-dotenv==1.1.1
 pytz==2025.2
